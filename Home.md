@@ -1,7 +1,6 @@
 # Lumina – Consulting
 <img src="https://github.com/user-attachments/assets/a2286273-6af2-46ca-8293-7939f012efe1" width="200">
 
-
 Welcome to **Lumina**, a technology consulting firm focused on building scalable, secure, and strategically aligned digital solutions.
 
 Think Bold. Build Bright.
@@ -85,5 +84,7 @@ We combine:
 - Design intelligence  
 - Long-term vision  
 
+# Our Color Palette
+<img src="https://github.com/chochesanchez/reto_cambiarNombre/blob/main/palette%20(13).png" width= "200">
 
 
