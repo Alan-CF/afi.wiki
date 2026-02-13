@@ -4,7 +4,7 @@ Welcome to **Lumina**, a technology consulting firm focused on building scalable
 
 Think Bold. Build Bright.
 
----
+
 
 # Our Services
 
@@ -20,7 +20,7 @@ We align technology with your business objectives.
 - Define architecture and infrastructure
 - Identify technical debt and modernization strategies
 
----
+
 
 ## 2. Custom Software Development
 
@@ -34,7 +34,7 @@ We build secure, scalable, and fully customized digital products.
 - SaaS platforms  
 - Enterprise systems  
 
----
+
 
 ## 3. Digital Transformation
 
@@ -47,7 +47,7 @@ We accelerate your company’s technological evolution.
 - Operational efficiency  
 - Data-driven decision-making  
 
----
+
 
 ## 4. UX/UI & Product Design
 
@@ -61,7 +61,7 @@ We design digital experiences centered on usability, clarity, and business impac
 - Interface design systems  
 - Conversion and usability optimization  
 
----
+
 
 ## 5. Maintenance & Evolutionary Support
 
@@ -76,8 +76,6 @@ We ensure long-term stability, security, and continuous improvement of your syst
 - Security updates and vulnerability mitigation  
 
 
----
-
 # Our Philosophy
 
 At Lumina, technology is not just about building software — it is about building sustainable, scalable digital foundations that enable growth.
@@ -89,5 +87,5 @@ We combine:
 - Design intelligence  
 - Long-term vision  
 
----
+
 
