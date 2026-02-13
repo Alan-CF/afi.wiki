@@ -1,5 +1,2 @@
-Consultoría Tecnológica Estratégica: Alineamos la tecnología con los objetivos de tu negocio. Analizamos tu situación actual, identificamos oportunidades de mejora y diseñamos una hoja de ruta tecnológica clara y escalable.
-Desarrollo de Software a Medida: Creamos aplicaciones web y móviles totalmente personalizadas, seguras y escalables, diseñadas para adaptarse a tus necesidades y potenciar tus ideas.
-Transformación Digital: Impulsamos la evolución tecnológica de tu empresa mediante la optimización de procesos, integración de herramientas digitales e implementación de nuevas tecnologías para acelerar el crecimiento.
-UX/UI y Diseño de Producto: Diseñamos experiencias digitales centradas en el usuario, combinando usabilidad, estética y estrategia para crear productos intuitivos, atractivos y beneficiosos.
-Mantenimiento y Soporte Evolutivo: Brindamos soporte técnico continuo, mejora de rendimiento, actualizaciones, optimización de infraestructura y refactorización de código para asegurar la estabilidad y evolución constante de tus soluciones.
+Lumina Consultings
+EST. 2026
