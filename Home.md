@@ -30,11 +30,7 @@ We build secure, scalable, and fully customized digital products.
 
 - Web applications  
 - Mobile applications  
-- APIs and backend systems  
-- SaaS platforms  
-- Enterprise systems  
-
-
+- APIs and backend systems   
 
 ## 3. Digital Transformation
 
